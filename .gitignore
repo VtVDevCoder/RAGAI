@@ -67,4 +67,4 @@ node_modules/
 .parcel-cache
 .next/
 .nuxt/
-.vercel
+.vercel.env.test
